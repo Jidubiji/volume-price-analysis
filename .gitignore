@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+.pytest_cache/
+.coverage
+*.log
+*.csv
+*.parquet
+result*.json
+outputs/
+data/

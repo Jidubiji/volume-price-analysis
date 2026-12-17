@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "volume-price-analysis",
+  "version": "1.3.0",
+  "description": "量价分析插件：新增多头/空头/震荡行情环境识别、区间位置与三情景交易计划，保留量价反转诊断和风险仓位建议。",
+  "author": {
+    "name": "Jidubiji"
+  },
+  "keywords": [
+    "量价分析",
+    "趋势反转",
+    "趋势延续",
+    "美股",
+    "technical-analysis",
+    "VPR",
+    "BTC",
+    "仓位管理",
+    "trade-decisions",
+    "多头行情",
+    "空头行情",
+    "震荡区间",
+    "ADX"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "量价分析插件",
+        "shortDescription": "多空震荡、量价趋势与仓位决策",
+        "longDescription": "输入INTC、QQQ或BTCUSDT等代码，在可用行情和Python执行环境中计算日线、30分钟/4小时与5分钟多空震荡环境、ADX14/ATR/EMA、趋势延续及反转，再给出当前仓位立场与多头/空头/震荡三情景触发价、失效价、条件性仓位和风险预算。云端独立Python服务尚未部署，规则与仓位带未经历史样本外验证。",
+        "developerName": "Jidubiji",
+        "category": "Finance",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "用量价分析插件分析 INTC 的趋势延续、衰竭与反转。",
+          "对比 QQQ、NVDA、INTC、BE 的最新量价状态。",
+          "按量价规则回顾这只股票过去5个交易日的趋势变化。"
+        ],
+        "logo": "./assets/volume-price.svg",
+        "composerIcon": "./assets/volume-price.svg"
+      }
+    }
+  },
+  "repository": "https://github.com/Jidubiji/volume-price-analysis"
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "massive-market-data": {
+      "type": "streamable-http",
+      "url": "https://mcp.massive.com/",
+      "headers": {},
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

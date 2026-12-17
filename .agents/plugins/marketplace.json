@@ -1,0 +1,20 @@
+{
+  "name": "jidubiji-vpr",
+  "interface": {
+    "displayName": "季度笔记 · 量价分析"
+  },
+  "plugins": [
+    {
+      "name": "volume-price-analysis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/volume-price-analysis"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Finance"
+    }
+  ]
+}
